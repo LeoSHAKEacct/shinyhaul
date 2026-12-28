@@ -1,10 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Haven Craft</title>
-<meta name="claude:search" content="Landing page for Haven Craft, a small group of online shops. Each shop has its own name and look: Angel's paradise for party dresses and hair, Haven Jewels for earrings, pendants and rings. Dark warm index page with large cards linking to each storefront. Hub, directory, brand home.">
+<title>Shiny Haul</title>
+<meta name="claude:search" content="Landing page for Shiny Haul, a small group of online shops. Each shop has its own name and look: Haven Jewels for earrings, pendants and rings, Angel's paradise for party dresses and hair. Dark warm index page with large cards linking to each storefront. Hub, directory, brand home, shinyhaul.com.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A few small shops. Jewellery, party dresses, and whatever comes next.">
-<link rel="icon" href="jewels/img/star-silver.webp">
+<meta name="description" content="A few small shops. Jewellery, party dresses, and whatever comes next. Everything ships from the US.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Shiny Haul">
+<meta property="og:description" content="A few small shops. Jewellery, party dresses, and whatever comes next.">
+<meta property="og:url" content="https://shinyhaul.com/">
+<meta property="og:type" content="website">
 <style>
 :root{--ink:#17120f;--cream:#f7f2ea;--brass:#c9a227;--dim:#9b9088}
 *{box-sizing:border-box}
@@ -18,6 +22,8 @@ img{display:block;width:100%}
 .wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,22px);width:100%}
 
 header{padding:clamp(54px,10vw,110px) 0 clamp(30px,5vw,54px)}
+.lockup{display:flex;align-items:center;gap:clamp(12px,1.8vw,20px)}
+.lockup .mark{width:clamp(44px,7vw,68px);flex:none}
 header h1{font-size:clamp(40px,8vw,74px);line-height:1}
 header h1 em{font-style:italic;color:var(--brass)}
 header p{margin:18px 0 0;max-width:40ch;color:var(--dim);font-size:clamp(16px,2vw,19px)}
@@ -50,7 +56,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <body>
 
 <header><div class="wrap">
-  <h1>Haven <em>Craft</em></h1>
+  <div class="lockup">
+    <img class="mark" src="mark.svg" alt="" width="68" height="68">
+    <h1>Shiny <em>Haul</em></h1>
+  </div>
   <p>A few small shops, each with its own name. Everything ships from the US.</p>
 </div></header>
 
@@ -90,7 +99,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </div>
 
 <footer><div class="wrap">
-  <span>Haven Craft</span>
+  <span>Shiny Haul &middot; shinyhaul.com</span>
   <span><a href="https://www.tiktok.com/@havencraft_homeco" target="_blank" rel="noopener">@havencraft_homeco</a></span>
 </div></footer>
 
