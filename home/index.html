@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Haven Home</title>
+<meta name="claude:search" content="Online home and comfort shop page for Haven Home, part of Shiny Haul. Oversized hoodies, three-piece lounge sets, and rose gift boxes for Valentine's. Visitors pick a colour for each piece and buy through TikTok Shop. Warm cream, ink and brass fields with large product photography and quiet serif lettering. Boutique storefront, lookbook, landing page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Oversized hoodies, lounge sets and rose gift boxes. Ships from the US.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Haven Home">
+<meta property="og:description" content="Oversized hoodies, lounge sets and rose gift boxes. Ships from the US.">
+<meta property="og:url" content="https://shinyhaul.com/home/">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#241c16; --cream:#f7f2ea; --brass:#9a7b3f; --line:#e0d5c4;
+  --field:var(--cream); --fg:var(--ink);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font:400 17px/1.55 ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:ui-serif,Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.01em;margin:0}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,20px)}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:#f7f2eae8;backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{font-family:ui-serif,Georgia,serif;font-size:21px;letter-spacing:.06em;text-decoration:none}
+.brand b{font-weight:400;color:var(--brass)}
+nav.top{display:flex;gap:18px;font-size:14px;letter-spacing:.04em}
+nav.top a{text-decoration:none;opacity:.72}
+nav.top a:hover{opacity:1}
+@media(max-width:720px){nav.top{display:none}}
+
+/* hero */
+.hero{padding:clamp(56px,11vw,120px) 0 clamp(40px,7vw,76px);text-align:center}
+.hero h1{font-size:clamp(44px,9vw,86px);line-height:.98}
+.hero h1 em{font-style:italic;color:var(--brass)}
+.hero p{max-width:34ch;margin:20px auto 0;opacity:.72;font-size:clamp(16px,2vw,19px)}
+.hero .meta{margin-top:26px;font-size:13px;letter-spacing:.09em;text-transform:uppercase;opacity:.5}
+
+/* strip */
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-bottom:clamp(50px,8vw,96px)}
+.strip img{width:100%;aspect-ratio:1;object-fit:cover}
+@media(max-width:720px){.strip{grid-template-columns:repeat(2,1fr)}}
+
+/* product */
+.piece{background:var(--field);color:var(--fg);border-radius:22px;overflow:hidden;
+  display:grid;grid-template-columns:1fr 1fr;gap:0;margin-bottom:clamp(24px,4vw,44px);
+  transition:background .4s,color .4s}
+@media(max-width:860px){.piece{grid-template-columns:1fr}}
+.piece .shot{position:relative;background:#fff;aspect-ratio:1}
+.piece .shot img{width:100%;height:100%;object-fit:cover}
+.piece.contain .shot img{object-fit:contain;padding:7%}
+.piece .info{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.piece h2{font-size:clamp(28px,4vw,40px)}
+.piece .desc{opacity:.78;max-width:42ch}
+.piece .mat{font-size:13.5px;letter-spacing:.05em;text-transform:uppercase;opacity:.52}
+
+fieldset{border:0;padding:0;margin:0}
+legend{font-size:13.5px;letter-spacing:.05em;text-transform:uppercase;opacity:.52;margin-bottom:9px;padding:0}
+.opts{display:flex;gap:10px;flex-wrap:wrap}
+.sw{width:40px;height:40px;border-radius:50%;background:var(--c);position:relative;
+  box-shadow:inset 0 0 0 1px #0002}
+.sw[aria-pressed=true]::after{content:"";position:absolute;inset:-5px;border-radius:50%;
+  border:1.5px solid currentColor;opacity:.75}
+
+.buyrow{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:4px}
+.price{font-family:ui-serif,Georgia,serif;font-size:27px}
+.buy{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:0 26px;border-radius:99px;
+  background:var(--ink);color:var(--cream);text-decoration:none;font-size:15.5px;letter-spacing:.02em;
+  transition:transform .15s,opacity .15s}
+.buy:hover{transform:translateY(-1px);opacity:.9}
+.piece[style*="--fg"] .buy{background:var(--fg);color:var(--field)}
+
+/* footer */
+footer{border-top:1px solid var(--line);margin-top:clamp(56px,9vw,110px);padding:44px 0 60px}
+footer .wrap{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
+footer .brand{font-size:19px}
+footer nav{display:flex;flex-direction:column;gap:7px;font-size:14.5px}
+footer nav a{text-decoration:none;opacity:.68}
+footer nav a:hover{opacity:1}
+.fine{font-size:13px;opacity:.5;max-width:46ch;line-height:1.6}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="brand" href="#top">Haven <b>Home</b></a>
+  <nav class="top" id="topnav"></nav>
+</div></header>
+
+<main id="top">
+  <section class="hero"><div class="wrap">
+    <h1>Soft things,<br><em>cold months</em></h1>
+    <p>Oversized hoodies, three-piece lounge sets, and a rose that never needs water.</p>
+    <div class="meta">Ships from the US &middot; Part of Shiny Haul</div>
+  </div></section>
+
+  <div class="strip">
+    <img src="img/hoodie-beige.webp" alt="Oversized hoodie in beige" loading="lazy">
+    <img src="img/pj-blue.webp" alt="Three-piece lounge set in ice blue" loading="lazy">
+    <img src="img/apple-open.webp" alt="Red apple gift box open, rose inside" loading="lazy">
+    <img src="img/rose-teal.webp" alt="Rotating rose gift box in teal" loading="lazy">
+  </div>
+
+  <div class="wrap"><div id="shop"></div></div>
+</main>
+
+<footer><div class="wrap">
+  <div>
+    <div class="brand">Haven <b>Home</b></div>
+    <p class="fine">Roses in the gift boxes are soap flowers, not fresh or preserved blooms. Pendants are plated copper alloy &mdash; we don&rsquo;t call anything silver or gold, because it isn&rsquo;t. Sizes and full measurements are on each product&rsquo;s TikTok Shop page. Checkout and shipping are handled by TikTok Shop.</p>
+  </div>
+  <nav id="footnav"></nav>
+</div></footer>
+
+<script>{
+/* ---------- PRODUCTS: copy a block to add a piece. tt = TikTok Shop product id. ---------- */
+/* www.tiktok.com + force_h5=1 is the shopper-facing page. Without force_h5 the
+   desktop path redirects to shop.tiktok.com, which answers 403 TLB. */
+const SHOP='https://www.tiktok.com/view/product/';
+const SHOPQ='?force_h5=1';
+const PRODUCTS=[
+ {id:'hoodie',name:'The Everything Hoodie',price:'$12.45',tt:'1732809561677992479',
+  mat:'Fleece-lined cotton blend \u00b7 oversized \u00b7 front pocket',
+  text:'Cut long and wide on purpose, with a pocket deep enough to keep both hands in. The one that ends up on the back of every chair in the house.',
+  colours:[{name:'Black',c:'#1d1d1f',field:'#edecea',img:'hoodie-black'},
+           {name:'Beige',c:'#d8c3a5',field:'#f6f0e6',img:'hoodie-beige'},
+           {name:'Ice blue',c:'#a9cbe3',field:'#eef4f8',img:'hoodie-blue'},
+           {name:'Burgundy',c:'#73202f',field:'#f4eaec',img:'hoodie-burgundy'},
+           {name:'Grey',c:'#c4c6c8',field:'#f0f1f2',img:'hoodie-grey'},
+           {name:'White',c:'#f2f2f0',field:'#f7f5f1',img:'hoodie-white'}]},
+
+ {id:'lounge',name:'Three-Piece Lounge Set',price:'from $24.09',tt:'1732662021084254751',
+  mat:'Brushed knit \u00b7 robe, crop top and wide-leg pant',
+  text:'A long robe, a crop top and wide-leg pants that all match. Wear the three together on a slow morning or take the robe on its own over anything.',
+  colours:[{name:'Ice blue',c:'#b6d7e8',field:'#eff5f9',img:'pj-blue'},
+           {name:'Black',c:'#1d1d1f',field:'#edecea',img:'pj-black'},
+           {name:'Red',c:'#c42f2a',field:'#f7ebea',img:'pj-red'},
+           {name:'White',c:'#f1f1ef',field:'#f7f6f3',img:'pj-white'},
+           {name:'Tan',c:'#c9a681',field:'#f5efe7',img:'pj-tan'}]},
+
+ {id:'apple',name:'Red Apple Gift Box',price:'$24.09',tt:'1732662035995202079',
+  mat:'Lacquered box \u00b7 soap-flower rose \u00b7 plated copper-alloy pendant',
+  text:'Closed it is a red apple. Open it and the sides fall away to a rose under glass, with a drawer underneath holding the necklace. The opening is most of the gift.',
+  colours:[{name:'Closed',c:'#b9202a',field:'#f6e9ea',img:'apple-closed'},
+           {name:'Open',c:'#8e1b22',field:'#f4e7e8',img:'apple-open'},
+           {name:'The rose',c:'#d23b36',field:'#f8ecea',img:'apple-rose'},
+           {name:'With pendant',c:'#6f171d',field:'#f2e6e7',img:'apple-necklace'}]},
+
+ {id:'rose',name:'Rotating Rose Box',price:'$13.69',tt:'1732667880187662879',
+  mat:'Gift box \u00b7 soap-flower rose \u00b7 turns on its base',
+  text:'The lid turns and the rose comes round with it. Small enough to post, and it arrives in its own printed carrier bag.',
+  colours:[{name:'Red',c:'#c0272d',field:'#f7eaea',img:'rose-red'},
+           {name:'Teal',c:'#7fc6c9',field:'#eef6f6',img:'rose-teal'},
+           {name:'Pink',c:'#e89ab4',field:'#fbeef2',img:'rose-pink'},
+           {name:'With pendant',c:'#caa14a',field:'#f7f1e4',img:'rose-gold'}]},
+
+];
+
+const $=s=>document.querySelector(s);
+const state=Object.fromEntries(PRODUCTS.map(p=>[p.id,0]));
+
+$('#shop').innerHTML=PRODUCTS.map(p=>`
+<section class="piece" id="${p.id}" aria-label="${p.name}">
+  <div class="shot"><img alt=""></div>
+  <div class="info">
+    <div>
+      <h2>${p.name}</h2>
+      <div class="mat">${p.mat}</div>
+    </div>
+    <p class="desc">${p.text}</p>
+    <fieldset><legend>Colour: <span class="cn"></span></legend>
+      <div class="opts">${p.colours.map((c,i)=>
+        `<button class="sw" data-i="${i}" aria-label="${c.name}" aria-pressed="${i===0}" style="--c:${c.c}"></button>`
+      ).join('')}</div>
+    </fieldset>
+    <div class="buyrow">
+      <span class="price">${p.price}</span>
+      <a class="buy" href="${SHOP}${p.tt}${SHOPQ}" target="_blank" rel="noopener">Buy on TikTok Shop &rarr;</a>
+    </div>
+  </div>
+</section>`).join('');
+
+function paint(p){
+  const i=state[p.id], c=p.colours[i], el=document.getElementById(p.id);
+  el.style.setProperty('--field',c.field);
+  el.querySelector('.cn').textContent=c.name;
+  el.querySelectorAll('.sw').forEach((b,n)=>b.setAttribute('aria-pressed',n===i));
+  const img=el.querySelector('.shot img');
+  img.src=`img/${c.img}.webp`;
+  img.alt=`${p.name}, ${c.name.toLowerCase()}`;
+}
+PRODUCTS.forEach(paint);
+
+$('#shop').addEventListener('click',e=>{
+  const b=e.target.closest('.sw'); if(!b) return;
+  const p=PRODUCTS.find(x=>x.id===b.closest('.piece').id);
+  state[p.id]=+b.dataset.i; paint(p);
+});
+
+const links=PRODUCTS.map(p=>`<a href="#${p.id}">${p.name}</a>`).join('');
+$('#topnav').innerHTML=links;
+$('#footnav').innerHTML=links+'<a href="https://leoshakeacct.github.io/angels-paradise/">Angel&rsquo;s paradise</a><a href="/">All shops</a>';
+}</script>
+</body></html>
